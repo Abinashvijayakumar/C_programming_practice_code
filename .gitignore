@@ -1,0 +1,17 @@
+# Ignore object files
+*.o
+
+# Ignore compiled binaries
+a.out
+*.exe
+
+# Ignore build directories
+/build/
+/bin/
+/obj/
+
+# Ignore dependency files
+*.d
+
+# Ignore core dumps
+core
